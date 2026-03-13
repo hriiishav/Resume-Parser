@@ -1,0 +1,6 @@
+John Doe
+Backend Developer
+Experience: 5 years
+Skills: Java, Spring Boot, MySQL, Docker, Kubernetes, REST API, Git
+Experience with building microservices and working with Kafka.
+Email: john.doe@example.com

@@ -1,0 +1,57 @@
+{
+  "name": "John Doe",
+  "salary": "$180,000 - $220,000",
+  "yearOfExperience": 5,
+  "resumeSkills": [
+    "Java",
+    "Spring Boot",
+    "MySQL",
+    "Docker",
+    "Kubernetes",
+    "REST API",
+    "Git",
+    "Kafka"
+  ],
+  "matchingJobs": [
+    {
+      "jobId": "JD-742",
+      "role": "Scientific Programmer/Software Engineer",
+      "aboutRole": "Riverside Research is an independent National Security Nonprofit dedicated to research and development in the national interest. We provide high-end technical services, research and development, and pr...",
+      "skillsAnalysis": [
+        {
+          "skill": "C",
+          "presentInResume": false
+        },
+        {
+          "skill": "C++",
+          "presentInResume": false
+        },
+        {
+          "skill": "Fortran",
+          "presentInResume": false
+        },
+        {
+          "skill": "Linux",
+          "presentInResume": false
+        },
+        {
+          "skill": "Python",
+          "presentInResume": false
+        },
+        {
+          "skill": "Shell scripting",
+          "presentInResume": false
+        },
+        {
+          "skill": "MPI",
+          "presentInResume": false
+        },
+        {
+          "skill": "OpenMP",
+          "presentInResume": false
+        }
+      ],
+      "matchingScore": 0
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Matcher</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Resume Matcher</h1>
+        <p>Upload a resume and paste a job description to see the matching score.</p>
+        
+        <form id="matchForm">
+            <div class="form-group">
+                <label for="role">Target Role:</label>
+                <input type="text" id="role" name="role" placeholder="e.g. Backend Developer" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="resume">Upload Resume (PDF or Text):</label>
+                <input type="file" id="resume" name="resume" accept=".pdf,.txt" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="jdText">Job Description:</label>
+                <textarea id="jdText" name="jdText" rows="10" placeholder="Paste the job description here..." required></textarea>
+            </div>
+            
+            <button type="submit" id="submitBtn">Calculate Match Score</button>
+        </form>
+
+        <div id="result" class="result-container" style="display: none;">
+            <h2>Results</h2>
+            <div id="resultContent"></div>
+            <pre id="jsonOutput"></pre>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
